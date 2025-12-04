@@ -1,0 +1,12 @@
+.chartContainer {
+  width: 100%;
+  height: 100%;
+  background: white;
+}
+
+.noData {
+  text-align: center;
+  color: #7f8c8d;
+  padding: 2rem;
+  font-size: 1.1rem;
+}
